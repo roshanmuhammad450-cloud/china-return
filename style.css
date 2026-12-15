@@ -1,0 +1,22 @@
+*{box-sizing:border-box}body{margin:0;font:16px system-ui,sans-serif;background:#f4f4f6;color:#222}
+header{position:sticky;top:0;background:#e30613;color:#fff;padding:calc(10px + env(safe-area-inset-top)) 14px 10px;display:flex;align-items:center;gap:10px;font-size:19px;z-index:5}
+header img{width:30px;border-radius:7px}header a{color:#fff;font-size:30px;text-decoration:none;line-height:1}
+main{padding:12px 12px calc(30px + env(safe-area-inset-bottom));max-width:600px;margin:auto}
+.card{display:block;position:relative;background:#fff;border-radius:14px;padding:14px;margin-bottom:10px;color:inherit;text-decoration:none;box-shadow:0 1px 3px #0002}
+.card h2,.card h3{margin:0 0 4px}.card.done{opacity:.6}
+small,.ft{color:#777}.ft{text-align:center}
+.b{position:absolute;right:12px;top:12px;background:#e30613;color:#fff;border-radius:12px;padding:2px 9px;font-size:13px}
+h3 .b{position:static;margin-left:6px}
+input,textarea{width:100%;padding:11px;margin:6px 0;border:1px solid #ccc;border-radius:10px;font:inherit}
+button,.btn{display:block;width:100%;padding:12px;margin:6px 0;border:0;border-radius:10px;background:#eee;font:inherit;text-align:center}
+.pri{background:#e30613;color:#fff}.del{background:none;color:#c00}
+.it{display:flex;gap:8px;align-items:center;padding:8px 0;border-top:1px solid #eee}.it input{width:22px;height:22px;margin:0;accent-color:#2a9d3f}
+.it.ok{color:#2a9d3f;text-decoration:line-through}
+.th{width:100%;border-radius:10px;max-height:300px;object-fit:cover}.fl{padding:8px 0}
+.box{text-align:center;padding:40px 20px;max-width:400px;margin:auto}.er{color:#c00}
+.sec{margin:16px 4px 8px}u{cursor:pointer}
+.toast{position:fixed;bottom:30px;left:50%;transform:translateX(-50%);background:#222;color:#fff;padding:10px 18px;border-radius:20px;z-index:30}
+.ov{position:fixed;inset:0;background:#000e;display:flex;align-items:center;justify-content:center;z-index:20}.ov img{max-width:100%;max-height:100%}
+body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+input,textarea{-webkit-user-select:text;user-select:text;-webkit-touch-callout:default}
+img{-webkit-user-drag:none}.th,.ov img{pointer-events:none}
