@@ -8,5 +8,5 @@ window.CONFIG = {
     messagingSenderId: "92251158984",
     appId: "1:92251158984:web:91e8e88928590f251728fd"
   },
-  teamEmail: "roshanmuhammad450@gmail.com"
+  teamEmail: "team@chinareturn.app"
 };
